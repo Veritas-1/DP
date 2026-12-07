@@ -1,4 +1,4 @@
-# Ubuntu 22.04 从零搭建 RoboTwin 2.0 + Diffusion Policy：按实际成功流程修订版
+# Ubuntu 22.04 从零搭建 RoboTwin 2.0 + Diffusion Policy
 
 > **文档版本**：2.0（2026-11-02 整理）  
 > **依据**：原《Ubuntu 从零搭建 RoboTwin 2.0 + Diffusion Policy 复现实验环境》、本次用户实际终端日志，以及对应的项目源码。  
